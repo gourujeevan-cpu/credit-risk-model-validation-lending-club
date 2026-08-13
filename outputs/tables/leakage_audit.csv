@@ -1,0 +1,9 @@
+excluded_field,reason
+loan_status,Post-origination / outcome information unavailable at underwriting
+out_prncp,Post-origination / outcome information unavailable at underwriting
+total_pymnt,Post-origination / outcome information unavailable at underwriting
+recoveries,Post-origination / outcome information unavailable at underwriting
+last_pymnt_amnt,Post-origination / outcome information unavailable at underwriting
+last_fico_range_low,Post-origination / outcome information unavailable at underwriting
+hardship_flag,Post-origination / outcome information unavailable at underwriting
+settlement_status,Post-origination / outcome information unavailable at underwriting

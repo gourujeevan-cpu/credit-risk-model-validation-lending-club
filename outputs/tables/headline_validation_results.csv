@@ -1,0 +1,12 @@
+measure,value,interpretation
+Development AUC,0.7055999955621631,Rank ordering on fit sample
+Validation AUC,0.7205419242358612,First temporal challenge
+Test AUC,0.6856434815465295,Final out-of-time discrimination
+Test Gini,0.3712869630930591,2 × AUC − 1
+Test Brier Score,0.16804572749813027,Probability error; lower is better
+CV mean AUC,0.6956166065665548,Five-fold stratified development CV
+CV AUC standard deviation,0.01648944449753971,Resampling variability
+Score PSI,0.028967535185212737,Stable
+Test calibration intercept,0.16343136535367267,Target 0
+Test calibration slope,0.8437488949595601,Target 1
+Test expected calibration error,0.05695659578589565,Weighted decile gap

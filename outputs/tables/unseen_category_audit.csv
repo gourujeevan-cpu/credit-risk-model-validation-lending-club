@@ -1,0 +1,4 @@
+sample,feature,unseen_level,observations
+validation,purpose,RENEWABLE_ENERGY,6
+test,home_ownership,ANY,3
+test,purpose,RENEWABLE_ENERGY,7
